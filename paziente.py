@@ -31,8 +31,8 @@ class Paziente:
 
         media = self.risultato_analisi.mean()
         std = self.risultato_analisi.std()
-        deviazione_standard = (self.risultato_analisi - media) / std
+        z-score = (self.risultato_analisi - media) / std
 
         return (f"Valore minimo: {min_value} - Valore massimo {max_value}\n"
                 f"Media dei valori: {round(media,2)} \n"
-                f"Deviazione standard dei valori {deviazione_standard}")
+                f"Deviazione standard dei valori {z-score}")
